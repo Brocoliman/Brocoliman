@@ -1,6 +1,6 @@
 # Lucas Wang
 
-CS & Math at Yale.
+Dream tomorrow's technology, wield today's tools. CS & Math at Yale.
 [Linkedin](https://www.linkedin.com/in/lucas-wang-85aa6b329/)
 [Email](lucas.wang@yale.edu)
 [Scholar](https://scholar.google.com/citations?user=mj9ViugAAAAJ&hl=en&oi=sra)
