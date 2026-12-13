@@ -6,7 +6,7 @@ Dream tomorrow's technology, wield today's tools. CS & Math at Yale.
 [Scholar](https://scholar.google.com/citations?user=mj9ViugAAAAJ&hl=en&oi=sra)
 
 My long-term interests are (in no particular order):
-- Robotics, including physical AI, RL, manipulation.
+- Robotics, including physical AI, RL, hierarchical systems.
 - Continual learning, such as test-time training. 
 - Efficiency gap: the human brain proves that "human-level intelligence" is possible with 20 watts of power, while trillion-parameter models require up to kilowatts. There could be a new architecture (or, a crucial reformation of LLMs) that will drastically reduce the power cost and make intelligence open to everyone.
 - Native weight-based vs tool-based methodology, figuring out what combination of both makes the most sense for either solving a given problem, or for general intelligence.
