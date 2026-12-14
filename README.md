@@ -13,12 +13,9 @@ My long-term interests are (in no particular order):
 
 ### Currently, I'm working on
 
-[Honing](https://github.com/HectorHHZ/llm-honing). Small decision models
-get good at a domain by playing in it, training on what happened, and improving the
-harness around them, shown in Red Alert 2 and Tank War. Led by Haoze He and Xuan Jiang.
-So far, I've developed the harness components, including evolution, grader security, experimentation, and am working on the game RL algorithms
+[Honing](https://github.com/HectorHHZ/llm-honing). Honing is an open-source framework in which small decision models improve at a domain by acting in it, training on the resulting experience, and refining the harness around them. Current demos include Red Alert 2, Tank War, and multiple other games. Led by Haoze He and Xuan Jiang. I built core harness components, including harness evolution, grader security, and infrastructure for harness experiments. I currently lead Experiment 1, which tests whether an LLM "System 2" can diagnose a fast "System 1" model's failures and choose better repairs, than fixed and bandit baselines at an equal compute budget.
 
-[ModelLabs](https://github.com/Brocoliman/modellabs). Early-stage foundation model playground; currently working on reasoning models.
+[ModelLabs](https://github.com/Brocoliman/modellabs). Early-stage foundation model playground; currently working on reasoning models. 
 
 ### Previously, I worked on 
 
