@@ -1,9 +1,10 @@
 # Lucas Wang
 
 Dream tomorrow's technology, wield today's tools. CS & Math at Yale.
-[Linkedin](https://www.linkedin.com/in/lucas-wang-85aa6b329/)
-[Email](lucas.wang@yale.edu)
-[Scholar](https://scholar.google.com/citations?user=mj9ViugAAAAJ&hl=en&oi=sra)
+
+[lwang.dev](https://lwang.dev/)
+
+[Linkedin](https://www.linkedin.com/in/lucas-wang-85aa6b329/) | [Email](lucas.wang@yale.edu) | [Scholar](https://scholar.google.com/citations?user=mj9ViugAAAAJ&hl=en&oi=sra)
 
 My long-term interests are (in no particular order):
 - Robotics, including physical AI, RL, hierarchical systems.
